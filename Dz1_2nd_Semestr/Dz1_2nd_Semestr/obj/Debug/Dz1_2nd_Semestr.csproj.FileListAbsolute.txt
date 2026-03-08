@@ -1,0 +1,7 @@
+C:\Users\Айрат\source\repos\Dz1_2nd_Semestr\Dz1_2nd_Semestr\bin\Debug\Dz1_2nd_Semestr.exe.config
+C:\Users\Айрат\source\repos\Dz1_2nd_Semestr\Dz1_2nd_Semestr\bin\Debug\Dz1_2nd_Semestr.exe
+C:\Users\Айрат\source\repos\Dz1_2nd_Semestr\Dz1_2nd_Semestr\bin\Debug\Dz1_2nd_Semestr.pdb
+C:\Users\Айрат\source\repos\Dz1_2nd_Semestr\Dz1_2nd_Semestr\obj\Debug\Dz1_2nd_Semestr.csproj.AssemblyReference.cache
+C:\Users\Айрат\source\repos\Dz1_2nd_Semestr\Dz1_2nd_Semestr\obj\Debug\Dz1_2nd_Semestr.csproj.CoreCompileInputs.cache
+C:\Users\Айрат\source\repos\Dz1_2nd_Semestr\Dz1_2nd_Semestr\obj\Debug\Dz1_2nd_Semestr.exe
+C:\Users\Айрат\source\repos\Dz1_2nd_Semestr\Dz1_2nd_Semestr\obj\Debug\Dz1_2nd_Semestr.pdb

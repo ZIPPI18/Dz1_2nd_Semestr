@@ -1,0 +1,24 @@
+PlayerName: Airat
+MaxLevel: 3
+Score: 120
+---
+PlayerName: ZIPPI
+MaxLevel: 5
+Score: 2240
+---
+PlayerName: 
+MaxLevel: 1
+Score: 0
+---
+PlayerName: тимс
+MaxLevel: 5
+Score: 4550
+---
+PlayerName: test
+MaxLevel: 2
+Score: 10
+---
+PlayerName: test1
+MaxLevel: 2
+Score: 10
+---
